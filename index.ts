@@ -21,10 +21,10 @@
  *
  */
 
-import fs from 'fs'
-import path from 'path'
+import fs from 'node:fs'
+import path from 'node:path'
 
-const codepointsFile = path.join(__dirname, 'MaterialSymbolsOutlined.codepoints')
+const codepointsFile = path.join(__dirname, 'MaterialSymbolsRounded.codepoints')
 const codepoints = fs.readFileSync(codepointsFile, 'utf-8')
 const codepointsArray = codepoints.split('\n')
 const codepointsMap = codepointsArray.reduce((acc, line) => {
